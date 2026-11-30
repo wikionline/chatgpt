@@ -1,39 +1,39 @@
 {
   "app": "WikiGPT",
-  "version": "3.3.16",
+  "version": "3.3.17",
   "users": [
     {
       "id": 1,
-      "username": "wiki",
-      "password": "wiki",
-      "expireDate": "2648-10-22",
+      "name": "wiki",
+      "family": "12345",
+      "ED": "2648-10-22",
       "active": true,
       "plan": "Pro",
-      "chatgptEmail": "gpt1@wikirobo.com",
+      "mil": "gpt1",
+      "CD": "2026-09-23",
+      "durationMonths": 1,
       "chatgptProjectName": "wiki",
-      "chatgptProjectUrl": "https://chatgpt.com/g/g-p-6b007b0e70748191a2bde277ce5b36ba/project",
-      "createdDate": "2026-09-23",
-      "durationMonths": 1
+      "chatgptProjectUrl": "https://chatgpt.com/g/g-p-6b007b0e70748191a2bde277ce5b36ba/project"
     },
     {
       "id": 2,
-      "username": "sayid",
-      "password": "12345",
-      "expireDate": "2027-12-21",
+      "name": "sayid",
+      "family": "12345",
+      "ED": "2027-12-21",
       "active": true,
       "plan": "Pro",
-      "chatgptEmail": "gpt1@wikirobo.com",
+      "mil": "gpt1",
       "chatgptProjectName": "sayid",
       "chatgptProjectUrl": "https://chatgpt.com/g/g-p-6b019a988bf881918708f2cd597ae139-sayid/project"
     },
     {
       "id": 3,
-      "username": "test",
-      "password": "1azza1",
-      "expireDate": "2027-01-25",
+      "name": "test",
+      "family": "1azza1",
+      "ED": "2027-01-25",
       "active": true,
       "plan": "Pro",
-      "chatgptEmail": "gpt1@wikirobo.com",
+      "mil": "gpt1",
       "chatgptProjectName": "test",
       "chatgptProjectUrl": "https://chatgpt.com/g/g-p-6b0803d0158c8191bbc757621e94d036-test/project"
     }
