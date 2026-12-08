@@ -1,6 +1,6 @@
 {
   "app": "WikiGPT",
-  "version": "3.3.17",
+  "version": "3.3.18",
   "users": [
     {
       "id": 1,
@@ -29,7 +29,7 @@
     {
       "id": 3,
       "name": "test",
-      "family": "1azza1",
+      "family": "%AppData%\\WikiGPTMaster\\settings.json",
       "ED": "2027-01-25",
       "active": true,
       "plan": "Pro",
