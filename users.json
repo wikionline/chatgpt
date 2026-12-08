@@ -29,11 +29,11 @@
     {
       "id": 3,
       "name": "test",
-      "family": "test",
+      "family": "123",
       "ED": "2027-01-25",
       "active": true,
       "plan": "Pro",
-      "mil": "gpt1",
+      "mil": "gpt3",
       "chatgptProjectName": "test",
       "chatgptProjectUrl": "https://chatgpt.com/g/g-p-6b0803d0158c8191bbc757621e94d036-test/project"
     }
