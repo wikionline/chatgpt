@@ -29,7 +29,7 @@
     {
       "id": 3,
       "name": "test",
-      "family": "%AppData%\\WikiGPTMaster\\settings.json",
+      "family": "test",
       "ED": "2027-01-25",
       "active": true,
       "plan": "Pro",
